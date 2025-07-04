@@ -1,0 +1,11 @@
+
+*.class
+
+*.jar
+.idea/
+.vscode/
+
+config.properties
+
+bin/
+target/
